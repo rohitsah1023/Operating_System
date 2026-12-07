@@ -1,10 +1,8 @@
 #include <stdio.h>
-
-
 int main(void)
 {
     int p[20], bt[20], pri[20], wt[20], tat[20];
-    int i, k, n, temp;
+    int i, k, n, temp,te;
 
 
     float wtavg = 0.0, tatavg = 0.0;
@@ -19,6 +17,7 @@ int main(void)
     if (n < 1 || n > 20)
     {
         printf("Number of processes must be between 1 and 20.\n");
+           printf("Number of processes must be between 1 and 20.\n");
         return 1;
     }
 
@@ -111,7 +110,7 @@ int main(void)
 
 
     // Display average waiting time
-    printf("\nAverage Waiting Time is --- %f", wtavg / n);
+    printf("\nAverag Waiting Time is --- %f", wtavg / n);
 
 
     // Display average turnaround time
